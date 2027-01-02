@@ -1,30 +1,32 @@
 # {REST:wise} Scripting
-## Scripting ProjectWise and other systems RESTfully
 
-No Fluff. No “Hello World.” Just Real Solutions.
+**Scripting ProjectWise and other systems RESTfully** · Chris Andrew
 
-This repo is for anyone who’s:
+[2027 editions](2027/README.md) · [2026 archive](2026/README.md) · [2025 archive](2025/README.md)
 
-Stared blankly at WSG’s empty JSON responses
-Fought PowerShell’s curly brace escaping (and lost, then won, then lost again)
-Watched a working script break because a document version changed
-If that’s you — welcome. You’ve found the right corner of the internet.
+[Subscribe on LinkedIn](https://www.linkedin.com/newsletters/rest-wise-scripting-7357335831553974273/) · [ChrisAndrewDigital archive](https://chrisandrewdigital.netlify.app/restwise/)
 
-### Why This Exists
+Ask me how big a ProjectWise folder is and I’ll ask you two questions. Are we including the subfolders? What about the previous versions?
 
-Inspired by Brian M. Flaherty, Dave Brumbaugh, P.E., and the ProjectWise PowerShell Blog — but built from my own day-to-day battles with ProjectWise, PowerShell, and Bentley’s iTwin APIs. I’m here to share the scripts, tools, and “wish I’d known this sooner” moments that actually help you get real work done.
+They’re the sort of questions behind these articles. You’ll find the PowerShell, SQL and Web Services Gateway (WSG) examples alongside the notes on what to check before you use them.
 
-### What You’ll Find Here
+## What are you trying to do?
 
-PowerShell snippets that actually run in production
-Power Automate tips that save hours of clicking
-Postman collections for reverse-engineering undocumented APIs
-Complete scripts, walkthroughs, and logic explanations
-Real-world automation insights for ProjectWise and iTwin
+| I want to… | Start here |
+| --- | --- |
+| Get a list of ProjectWise documents | [WSG requests and CSV export](20250810-GetDocsUsingWSG/README.md) |
+| Build a document register with version history | [SQL, PowerShell and a Windows interface](20250817_GetDocRegisterUsingSQL/README.md) |
+| Compare two folder storage totals | [SQL and WSG folder statistics](20260324-SQLvsWSG_FolderSize/README.MD) |
+| Find out which CAD settings apply | [ProjectWise managed workspaces](20260131-Workspaces/README.md) |
+| Keep track of project template changes | [ProjectWise data governance](20260505-ProjectWiseDataGovernance/README.md) |
+| Decide whether an EDMS is enough | [CDE vs EDMS](20250901_CDEvsEDMS/README.md) · [Comparison matrix](20250901_CDEvsEDMS/cde_matrix.csv) |
 
-### TL;DR
+## Before you run a script
 
-This repo is your source for real-world scripting and automation for ProjectWise and Bentley APIs — using PowerShell, Power Platform, and REST APIs. No nonsense, just solutions that work.
+Read the notes in its folder first. Some older examples start a login, select a datasource or write an export as soon as they run. Use an authorised test environment and check a small set of known documents before working across a project. Keep credentials and real project data out of Git.
 
-Want more working scripts, reusable functions, and fewer silent failures?
-Subscribe to the newsletter. Let’s start scripting ProjectWise RESTfully.
+## Why I started writing this
+
+I’ve spent plenty of time staring at an empty JSON response and wondering what I’ve missed. [The first article](https://www.linkedin.com/pulse/welcome-restwise-scripting-chris-andrew-bzd1e) explains why I started sharing the things I wish I’d known sooner.
+
+With thanks to Brian M. Flaherty, Dave Brumbaugh, P.E., and the ProjectWise PowerShell Blog for the inspiration.
