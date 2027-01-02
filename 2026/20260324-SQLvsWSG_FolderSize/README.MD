@@ -1,6 +1,6 @@
 # How much storage does a ProjectWise folder use?
 
-[2026 archive](../2026/README.md) · [All topics](../README.md) · [Read the original article on LinkedIn](https://www.linkedin.com/pulse/using-sql-restwsg-analyse-projectwise-folder-storage-chris-andrew-k1j5e)
+[2026 archive](../README.md) · [All topics](../../README.md) · [Read the original article on LinkedIn](https://www.linkedin.com/pulse/using-sql-restwsg-analyse-projectwise-folder-storage-chris-andrew-k1j5e)
 
 If the SQL total and the Web Services Gateway (WSG) total disagree, put a file directly in the selected folder. Does it appear in both figures?
 
@@ -24,4 +24,4 @@ All three files contain executable examples at the end. Loading them can start a
 
 Choose a folder with a known file in the root and another in a child folder. Compare the two lists of document versions, then add their sizes in bytes. Check gateway paging, permissions and older versions before interpreting any difference as a storage problem.
 
-**Related** · [How the WSG document extract works](../20250810-GetDocsUsingWSG/README.md)
+**Related** · [How the WSG document extract works](../../2025/20250810-GetDocsUsingWSG/README.md)

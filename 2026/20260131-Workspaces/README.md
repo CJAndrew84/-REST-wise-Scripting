@@ -1,6 +1,6 @@
 # ProjectWise managed workspaces
 
-[2026 archive](../2026/README.md) · [All topics](../README.md)
+[2026 archive](../README.md) · [All topics](../../README.md)
 
 [Read the full article](20260131-Article.md)
 

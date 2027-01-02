@@ -1,6 +1,6 @@
 # ProjectWise template governance
 
-[2026 archive](../2026/README.md) · [All topics](../README.md)
+[2026 archive](../README.md) · [All topics](../../README.md)
 
 [Read “Why ProjectWise Templates Don’t Scale”](Article.md)
 

@@ -1,6 +1,6 @@
 # Build a ProjectWise document register with SQL and WPF
 
-[2025 archive](../2025/README.md) · [All topics](../README.md)
+[2025 archive](../README.md) · [All topics](../../README.md)
 
 [Read the article here](Article.md) · [Read on LinkedIn](https://www.linkedin.com/pulse/from-rest-raw-speed-building-projectwise-doc-register-chris-andrew-nyxle)
 

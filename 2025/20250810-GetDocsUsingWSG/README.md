@@ -1,6 +1,6 @@
 # Extract a ProjectWise document list through WSG
 
-[2025 archive](../2025/README.md) · [All topics](../README.md)
+[2025 archive](../README.md) · [All topics](../../README.md)
 
 [Read the article here](Article.md) · [Read on LinkedIn](https://www.linkedin.com/pulse/how-pull-information-you-need-out-projectwise-stop-clicking-andrew-ceire) · [View the PowerShell example](ProjectWise-Data-Extract.ps1)
 

@@ -14,12 +14,12 @@ They’re the sort of questions behind these articles. You’ll find the PowerSh
 
 | I want to… | Start here |
 | --- | --- |
-| Get a list of ProjectWise documents | [WSG requests and CSV export](20250810-GetDocsUsingWSG/README.md) |
-| Build a document register with version history | [SQL, PowerShell and a Windows interface](20250817_GetDocRegisterUsingSQL/README.md) |
-| Compare two folder storage totals | [SQL and WSG folder statistics](20260324-SQLvsWSG_FolderSize/README.MD) |
-| Find out which CAD settings apply | [ProjectWise managed workspaces](20260131-Workspaces/README.md) |
-| Keep track of project template changes | [ProjectWise data governance](20260505-ProjectWiseDataGovernance/README.md) |
-| Decide whether an EDMS is enough | [CDE vs EDMS](20250901_CDEvsEDMS/README.md) · [Comparison matrix](20250901_CDEvsEDMS/cde_matrix.csv) |
+| Get a list of ProjectWise documents | [WSG requests and CSV export](2025/20250810-GetDocsUsingWSG/README.md) |
+| Build a document register with version history | [SQL, PowerShell and a Windows interface](2025/20250817_GetDocRegisterUsingSQL/README.md) |
+| Compare two folder storage totals | [SQL and WSG folder statistics](2026/20260324-SQLvsWSG_FolderSize/README.MD) |
+| Find out which CAD settings apply | [ProjectWise managed workspaces](2026/20260131-Workspaces/README.md) |
+| Keep track of project template changes | [ProjectWise data governance](2026/20260505-ProjectWiseDataGovernance/README.md) |
+| Decide whether an EDMS is enough | [CDE vs EDMS](2025/20250901_CDEvsEDMS/README.md) · [Comparison matrix](2025/20250901_CDEvsEDMS/cde_matrix.csv) |
 
 ## Before you run a script
 
